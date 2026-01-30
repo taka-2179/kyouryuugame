@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>きょうりゅうジャンプ！</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="score-container">スコア: <span id="score">0</span></div>
+            <div id="game-over" class="hidden">
+                <h1>ゲームオーバー！</h1>
+                <p>スコア: <span id="final-score">0</span></p>
+                <button id="restart-button">もういちど あそぶ</button>
+            </div>
+            <div id="start-screen">
+                <h1>きょうりゅうジャンプ！</h1>
+                <p>スペースキー か 画面をタップ してジャンプ！</p>
+                <button id="start-button">スタート！</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
